@@ -1,1 +1,2 @@
 Hi my name is Jamal.  I am learning full-stack development at TECH42
+I am happy to learn more about git and gitHub
